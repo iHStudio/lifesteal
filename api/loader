@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "type": "FORGE",
+  "minecraftVersion": "1.20.1",
+  "loaderVersion": "47.4.32",
+  "format": "INSTALLER",
+  "customVersion": null,
+  "file": {
+    "name": "forge-1.20.1-47.4.32-installer.jar",
+    "path": "versions/forge-1.20.1-47.4.32/",
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.32/forge-1.20.1-47.4.32-installer.jar",
+    "size": 8879649,
+    "sha1": "f0cc7ca229a7df939e17357ebf8078401879bd29",
+    "type": "OTHER"
+  },
+  "updatedAt": "2026-12-19T23:37:58.856Z"
+}
