@@ -12,8 +12,8 @@ Lifesteal es una modalidad de supervivencia multijugador (PvP) donde matar a otr
 
 (habitualmente baneado del servidor o atrapado en modo espectador).
 
-- **Minecraft:** 1.20.1
-- **Loader:** Forge 47.4.32
+- **Minecraft:** 1.21.1
+- **Loader:** Fabric 0.20.1
 - **Versión:** 1.0.0
 - **RAM recomendada:** 8 GB
 
