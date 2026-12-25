@@ -1,17 +1,9 @@
 {
   "success": true,
-  "type": "FORGE",
-  "minecraftVersion": "1.20.1",
-  "loaderVersion": "47.4.32",
-  "format": "INSTALLER",
+  "type": "FABRIC",
+  "minecraftVersion": "1.21.1",
+  "loaderVersion": "0.20.1",
   "customVersion": null,
-  "file": {
-    "name": "forge-1.20.1-47.4.32-installer.jar",
-    "path": "versions/forge-1.20.1-47.4.32/",
-    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.32/forge-1.20.1-47.4.32-installer.jar",
-    "size": 8879649,
-    "sha1": "f0cc7ca229a7df939e17357ebf8078401879bd29",
-    "type": "OTHER"
-  },
-  "updatedAt": "2026-12-21T03:12:33.763Z"
+  "file": null,
+  "updatedAt": "2026-12-25T21:10:36.726Z"
 }
